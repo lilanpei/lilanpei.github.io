@@ -12,7 +12,7 @@ This README is for whoever maintains the site next, and for anyone who wants to 
 - **Works on any screen.** The layout adapts from desktop down to phone width.
 - **Linked publications.** Every paper has a stable anchor (`#pub-iclr27`), so news items and research themes can link straight to it.
 - **Downloadable CV** as a PDF, linked from the menu and the contact links.
-- **Search and sharing metadata:** page description, Open Graph tags, language alternates and, on the English page, a schema.org `Person` record.
+- **Search and sharing metadata:** page description, Open Graph tags with a preview image for shared links, language alternates and, on the English page, a schema.org `Person` record.
 - **Light theme only, small and fast:** one stylesheet, about 30 lines of JavaScript and an SVG icon sprite.
 
 ## Repository layout
@@ -26,6 +26,7 @@ This README is for whoever maintains the site next, and for anyone who wants to 
 | `assets/cv/Lanpei_Li_CV.pdf` | The downloadable CV, linked from both pages. |
 | `assets/icons.svg` | Icon sprite ([Font Awesome Free](https://fontawesome.com/), CC BY 4.0). |
 | `assets/profile.JPG`, `assets/favicon.svg` | Profile photo and browser-tab icon. |
+| `assets/profile-preview.jpg` | Square crop of the photo, shown when a link to the site is shared (`og:image`). |
 | `404.html` | The "page not found" page. |
 | `.nojekyll` | Tells GitHub Pages to serve the files as they are, without Jekyll. |
 
@@ -87,10 +88,10 @@ The text, photo and CV are personal, so replace all of them with your own.
 1. **Create the repository.** Name it `<your-username>.github.io` and copy these files into it.
 2. **Turn on GitHub Pages.** In **Settings → Pages**, choose **Deploy from a branch**, then your default branch and the `/ (root)` folder. The site appears at `https://<your-username>.github.io/`.
 3. **Replace the content in `index.html` and `zh/index.html`.**
-   - The `<head>`: title, description, canonical and language-alternate URLs, Open Graph tags, and, on the English page, the JSON-LD `Person` record (name, email, profile links).
+   - The `<head>`: title, description, canonical and language-alternate URLs, Open Graph tags (including the `og:image` URL, size and alt text), and, on the English page, the JSON-LD `Person` record (name, email, profile links).
    - The header and hero: name, photo, contact links, and the CV link.
    - The sections and the footer.
-4. **Swap the files in `assets/`:** your photo, CV PDF and favicon.
+4. **Swap the files in `assets/`:** your photo, its square preview crop, CV PDF and favicon.
 5. **Restyle if you like.** Colors are CSS variables at the top of `style.css` (`--accent`, `--link`, `--bg`, …). Fonts come from Google Fonts, loaded in each page's `<head>`.
 6. **One language only?** Delete the `zh/` folder, remove the `lang-switch` block from the header, and remove the `hreflang` links from the `<head>`. The script needs no change.
 7. **Icons.** The sprite provides `i-email`, `i-scholar`, `i-github`, `i-orcid`, `i-linkedin`, `i-cv`, `i-location` and `i-external`:
