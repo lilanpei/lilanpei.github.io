@@ -2,7 +2,7 @@
 
 Source of Lanpei Li's academic homepage: **<https://lilanpei.github.io/>**
 
-A single-page academic website written in plain HTML and CSS, published by GitHub Pages straight from the `master` branch. There is no build step, framework or dependency to install: edit a file, push, and the site updates within a minute or two.
+A one-page academic website in English and Chinese, written in plain HTML and CSS and published by GitHub Pages straight from the `master` branch. There is no build step, framework or dependency to install: edit a file, push, and the site updates within a minute or two.
 
 This README is for whoever maintains the site next, and for anyone who wants to build a similar one.
 
@@ -12,7 +12,7 @@ This README is for whoever maintains the site next, and for anyone who wants to 
 - **Works on any screen.** The layout adapts from desktop down to phone width.
 - **Linked publications.** Every paper has a stable anchor (`#pub-iclr27`), so news items and research themes can link straight to it.
 - **Downloadable CV** as a PDF, linked from the menu and the contact links.
-- **Search and sharing metadata:** page description, Open Graph tags, language alternates and a schema.org `Person` record.
+- **Search and sharing metadata:** page description, Open Graph tags, language alternates and, on the English page, a schema.org `Person` record.
 - **Light theme only, small and fast:** one stylesheet, about 30 lines of JavaScript and an SVG icon sprite.
 
 ## Repository layout
@@ -53,7 +53,7 @@ Add an `<li>` to `<ul class="news">`, keeping the list newest first. Dates are w
 
 ### Add a publication
 
-Add an entry under the right `<h3 class="year">` heading in the Publications section (create the heading if the year is new). Give it a unique `id` of the form `pub-<venue><yy>`, so that news items and research themes can link to it.
+Add an entry to the `<ol class="pubs">` list under the right `<h3 class="year">` heading in the Publications section. For a new year, add both the heading and an empty list above the previous year. Give the entry a unique `id` of the form `pub-<venue><yy>`, so that news items and research themes can link to it; if two papers share a venue and year, add a short suffix (`pub-frame26-bench`, `pub-frame26-llm`).
 
 ```html
 <li class="pub" id="pub-iclr27">
@@ -68,6 +68,8 @@ Add an entry under the right `<h3 class="year">` heading in the Publications sec
 ```
 
 Leave out the `pub-links` line until there is something to link. If the paper belongs to one of the research themes, also add it to that theme's `Papers:` line (`<p class="related">`).
+
+On the Chinese page, copy the entry unchanged (titles and venues stay in English), but translate two link labels: `Code` becomes `代码` and `Preprint` becomes `预印本`. `DOI`, `arXiv` and `PDF` stay as they are.
 
 ### Update the CV
 
@@ -84,8 +86,8 @@ The text, photo and CV are personal, so replace all of them with your own.
 
 1. **Create the repository.** Name it `<your-username>.github.io` and copy these files into it.
 2. **Turn on GitHub Pages.** In **Settings → Pages**, choose **Deploy from a branch**, then your default branch and the `/ (root)` folder. The site appears at `https://<your-username>.github.io/`.
-3. **Replace the content in `index.html`.**
-   - The `<head>`: title, description, canonical and language-alternate URLs, Open Graph tags, and the JSON-LD `Person` record (name, email, profile links).
+3. **Replace the content in `index.html` and `zh/index.html`.**
+   - The `<head>`: title, description, canonical and language-alternate URLs, Open Graph tags, and, on the English page, the JSON-LD `Person` record (name, email, profile links).
    - The header and hero: name, photo, contact links, and the CV link.
    - The sections and the footer.
 4. **Swap the files in `assets/`:** your photo, CV PDF and favicon.
@@ -103,4 +105,8 @@ The text, photo and CV are personal, so replace all of them with your own.
 
 ## Publish
 
-Commit and push to the default branch. GitHub Pages rebuilds the site automatically; you can follow each deployment under the repository's **Deployments** section.
+Commit and push to `master` (in your own copy, the branch you chose in step 2). GitHub Pages rebuilds the site automatically; you can follow each deployment under the repository's **Deployments** section.
+
+## License
+
+The code (HTML structure, CSS and JavaScript) is released under the [MIT License](LICENSE). The license does not cover the personal content: the text, photo and CV are © Lanpei Li, all rights reserved. The icons in `assets/icons.svg` are from Font Awesome Free and are licensed under [CC BY 4.0](https://fontawesome.com/license/free).
