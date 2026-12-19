@@ -45,10 +45,10 @@ Keep the two pages in step: every change to `index.html` needs a matching change
 
 ### Add a news item
 
-Add an `<li>` to `<ul class="news">`, keeping the list newest first. Dates are written `Dec 2026` on the English page and `2026.12` on the Chinese page.
+Add an `<li>` to `<ul class="news">`, keeping the list newest first. Dates are shown as `Dec 2026` on the English page and `2026.12` on the Chinese page; in both, the `datetime` attribute holds the same month as `2026-12`.
 
 ```html
-<li><time>Dec 2026</time><span><a href="#pub-iclr27">“Paper title”</a> accepted at ICLR 2027.</span></li>
+<li><time datetime="2026-12">Dec 2026</time><span><a href="#pub-iclr27">“Paper title”</a> accepted at ICLR 2027.</span></li>
 ```
 
 ### Add a publication
