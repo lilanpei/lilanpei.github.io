@@ -24,7 +24,9 @@
   <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@600;700&family=Source+Sans+3:ital,wght@0,400;0,600;0,700;1,400&family=Source+Serif+4:opsz,wght@8..60,600;8..60,700&display=swap">
+  <!-- Web fonts load without blocking the page, so it still shows if Google Fonts is slow or unreachable. -->
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@600;700&family=Source+Sans+3:ital,wght@0,400;0,600;0,700;1,400&family=Source+Serif+4:opsz,wght@8..60,600;8..60,700&display=swap" media="print" onload="this.media='all'">
+  <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@600;700&family=Source+Sans+3:ital,wght@0,400;0,600;0,700;1,400&family=Source+Serif+4:opsz,wght@8..60,600;8..60,700&display=swap"></noscript>
   <link rel="stylesheet" href="../assets/css/style.css">
 </head>
 <body>
@@ -80,7 +82,7 @@
           我的研究聚焦于一个问题：<strong>如何让 AI 控制器在跨越云、边缘、物联网终端乃至卫星的异构动态基础设施中，自主管理结构化应用</strong>。为此，我将强化学习与分布式系统、Serverless / HPC 平台相结合，设计自适应的编排方法；同时搭建评测基准，让不同控制器能在统一标准下公平比较。此外，我还研究持续学习与参数高效微调（PEFT），使基于基础模型的控制器能够随需求变化不断自我调整。
         </p>
         <p>
-          读博之前，我曾在联想和 MobileXP 从事多年嵌入式 Android 开发，主要负责相机 HAL 层和设备驱动。
+          读博之前，我曾在联想和 MobileXP 从事多年嵌入式 Android 开发，主要负责设备驱动和相机硬件抽象层（HAL）。
         </p>
       </div>
 
@@ -129,7 +131,7 @@
         <li><time datetime="2026-09">2026.09</time><span>论文 <a href="#pub-neurips26">“STABLE: A Continual Learning Optimizer with Adaptive Drift Control”</a> 被 NeurIPS 2026 接收（Poster）。</span></li>
         <li><time datetime="2026-09">2026.09</time><span>论文 <a href="#pub-paa26">“On-Board Efficiency”</a> 发表于 Pattern Analysis and Applications 期刊，该文比较了压缩后的深度学习模型与经典模型在对地观测星上处理任务中的表现。</span></li>
         <li><time datetime="2026-08">2026.08</time><span>在 Euro-Par 2026 FRAME 研讨会（比萨）上报告了 <a href="#pub-frame26-bench">ContinuumBench</a>，并发表姊妹篇论文，探讨<a href="#pub-frame26-llm">大语言模型在物联网–边–云资源管理中的应用</a>。</span></li>
-        <li><time datetime="2026-07">2026.07</time><span>论文 <a href="#pub-aixia26">“Winter Is Over for Continual Learning”</a> 的预印本已上线，正式版本将收录于 AIxIA 2026 讨论论文专题（Discussion Paper Track）。</span></li>
+        <li><time datetime="2026-07">2026.07</time><span>论文 <a href="#pub-aixia26">“Winter Is Over for Continual Learning”</a>（AIxIA 2026）的预印本已在 <a href="https://doi.org/10.20944/preprints202607.1116.v1">Preprints.org</a> 上线。</span></li>
         <li><time datetime="2026-03">2026.03</time><span>在 Euromicro PDP 2026 AHPC<sup>3</sup> 研讨会（罗马尼亚克卢日-纳波卡）上作报告，介绍<a href="#pub-pdp26">基于强化学习的 Serverless 平台 Farm 骨架动态管理方法</a>。</span></li>
         <li><time datetime="2025-11">2025.11</time><span>在比萨大学 2025 年 PhD Spotlight 活动上展示学术海报。</span></li>
         <li><time datetime="2025-03">2025.03</time><span>在 Euromicro PDP 2025 AHPC<sup>3</sup> 研讨会（都灵）上作报告，介绍<a href="#pub-pdp25">云–边连续体中的去中心化资源管理</a>研究。</span></li>
@@ -151,7 +153,7 @@
             <h3>结构化应用与基于学习的自动扩缩容</h3>
           </header>
           <p>
-            我将结构化应用建模为由并行骨架（parallel skeleton）组合而成、具有显式瓶颈规律的系统，使控制器能够获得低方差的运行时特征。基于这一模型，我在 Kubernetes 上用 OpenFaaS 实现了 Farm 骨架，并搭建了基于 Gymnasium 的监控与控制层，实时提供队列、时延和 QoS 等指标。在这一测试平台上，基于强化学习的自动扩缩容器能够弥补 Serverless 平台的编排延迟，几乎所有任务都能在截止期内完成。这项工作源于我早期提出的一种混合架构：多个本地智能体在部分可观测的条件下各自管理连续体的一部分，再由全局编排器统一协调。
+            我将结构化应用建模为由并行骨架（parallel skeleton）组合而成的系统：骨架是可复用的并行模式（例如由一组相同工作节点构成的 Farm），具有显式的瓶颈规律，使控制器能够获得低方差的运行时特征。基于这一模型，我在 Kubernetes 上用 OpenFaaS 实现了 Farm 骨架，并搭建了基于 Gymnasium 的监控与控制层，实时提供队列、时延和服务质量（QoS）等指标。在这一测试平台上，表现最好的强化学习自动扩缩容控制器能够弥补 Serverless 平台的编排延迟，使 <strong>99%</strong> 的任务在截止期内完成，而反应式基线方法仅为 51–66%。这项工作源于我早期提出的一种混合架构：多个本地智能体在部分可观测的条件下各自管理连续体的一部分，再由全局编排器统一协调。
           </p>
           <p class="related">相关论文：<a href="#pub-pdp25">PDP 2025</a> <a href="#pub-pdp26">PDP 2026</a></p>
         </article>
@@ -162,7 +164,7 @@
             <h3>ContinuumBench：扩展连续体平台与评测基准</h3>
           </header>
           <p>
-            以融合卫星影像与物联网土壤遥测数据的对地观测应用为场景，我扩展了 ECLYPSE 模拟器，构建出“云–边–端–星”四层计算连续体，并模拟了卫星仅在通信窗口内可见的特性以及存储转发缓冲机制。ContinuumBench 在动态任务到达、工作节点弹性伸缩和节点故障等条件下实现闭环控制，并引入“完成感知”（completion-aware）的统计方式：超时或未完成的任务一律计为错过截止期。对九种控制器的评测表明，排名高度依赖评测方式：不考虑任务完成情况的指标会掩盖错过截止期的问题；而在完成感知的统计下，吞吐量相当的扩缩容器，其错过截止期的任务数可相差多达 <strong>50&nbsp;倍</strong>。在此基础上，我还构建了面向学习的控制层（learning-ready control layer），统一了观测、动作格式、可行性掩码和运行轨迹，使每次基准测试都能沉淀为可复现的数据集。
+            以融合卫星影像与物联网土壤遥测数据的对地观测应用为场景，我扩展了 ECLYPSE 模拟器，构建出“云–边–端–星”四层计算连续体，并模拟了卫星仅在通信窗口内可见的特性以及存储转发缓冲机制。在此之上，ContinuumBench 在动态任务到达、工作节点弹性伸缩和节点故障等条件下对控制器进行闭环评测，并引入“完成感知”（completion-aware）的统计方式：超时或未完成的任务一律计为错过截止期。对九种控制器的评测说明了这样做的必要性：在同一场景中，两种自动扩缩容控制器都完成了全部任务，错过截止期的比例却分别为 <strong>1%</strong> 和 <strong>57%</strong>，而只统计任务完成率的指标会掩盖这一差距。此外，我还构建了面向学习的控制层（learning-ready control layer），统一了观测、动作格式、可行性掩码和运行轨迹，使每次基准测试都能沉淀为可复现的数据集。
           </p>
           <p class="related">相关论文：<a href="#pub-frame26-bench">FRAME 2026</a> <a href="#pub-paa26">PAA 2026</a></p>
         </article>
@@ -182,12 +184,12 @@
       <div class="next">
         <h3 class="next-title">下一步：从运维意图中学习优化目标</h3>
         <p>
-          目前的控制器所优化的目标，其权重往往是预先设定好的；而运维人员提出的需求通常以服务等级协议（SLA）的形式出现，既有优先级之分，也可能彼此冲突。接下来，我希望从“在固定目标下选择动作”，转向<strong>直接从运维意图中学习优化目标</strong>，并在需求变化时及时更新这种映射。
+          目前的控制器所优化的目标，其权重往往是预先设定好的；而运维人员提出的需求通常以服务等级协议（SLA）的形式出现，既有优先级之分，也可能彼此冲突。接下来，我希望从“在固定目标下选择动作”，转向<strong>直接从运维意图中学习优化目标</strong>，并在需求变化时及时更新。初步结果见我们的 <a href="#pub-risedl26">RISE-DL 2026</a> 论文。
         </p>
         <div class="next-grid">
           <div class="next-item">
             <h4>持续意图转换</h4>
-            <p>由战略层的语言模型根据不断到来的意图和遥测数据生成控制参数，再由确定性的战术层控制器在亚秒级周期内确保决策可行。借助基于参数高效适配器的持续指令微调，模型在学习新意图的同时，不会遗忘已有的映射。</p>
+            <p>由战略层的语言模型根据不断到来的意图和遥测数据生成控制参数，再由确定性的战术层控制器在亚秒级周期内确保决策可行。借助基于参数高效适配器的持续指令微调，力求让模型在学习新意图的同时不遗忘已有的映射。</p>
           </div>
           <div class="next-item">
             <h4>基于执行结果的评测基准</h4>
@@ -243,7 +245,7 @@
             <p class="pub-title">Continual Instruction Tuning for LLM-based Management of Continuum Resources</p>
             <p class="pub-authors"><b>L. Li</b>, A. Vaccarella, V. Lomonaco, M. Coppola</p>
             <p class="pub-venue"><em>Workshop on Research and Innovation in Scalable and Efficient Deep Learning (RISE-DL), co-located with the 16th International Conference on the Internet of Things (IoT)</em>, Newcastle upon Tyne, UK. ACM, to appear.</p>
-            <p class="pub-links"><a href="https://arxiv.org/abs/2611.10292">arXiv</a></p>
+            <p class="pub-links"><a href="https://arxiv.org/abs/2611.10292">arXiv</a> <a href="https://github.com/lilanpei/continuum-intent-compiler">代码</a></p>
           </div>
         </li>
         <li class="pub" id="pub-aixia26">
@@ -251,8 +253,8 @@
           <div>
             <p class="pub-title">Winter Is Over for Continual Learning: From Continual Representation Learning to Continual Learning Agents</p>
             <p class="pub-authors">L. Quarantiello, <b>L. Li</b>, E. Tavan, I. Testa, G. Carfì, G. Gramaglia, J. Bell, D. Malitesta, P. Averty, E. N. Coleman, V. Lomonaco</p>
-            <p class="pub-venue"><em>24th International Conference of the Italian Association for Artificial Intelligence (AIxIA), discussion paper track</em>, Perugia, Italy. CEUR-WS, to appear.</p>
-            <p class="pub-links"><a href="https://doi.org/10.20944/preprints202607.1116.v1">预印本</a></p>
+            <p class="pub-venue"><em>24th International Conference of the Italian Association for Artificial Intelligence (AIxIA), discussion paper track</em>, Perugia, Italy. CEUR-WS Vol-4270.</p>
+            <p class="pub-links"><a href="https://ceur-ws.org/Vol-4270/short9.pdf">PDF</a> <a href="https://doi.org/10.20944/preprints202607.1116.v1">预印本</a></p>
           </div>
         </li>
         <li class="pub" id="pub-frame26-bench">
@@ -260,7 +262,7 @@
           <div>
             <p class="pub-title">ContinuumBench: Benchmarking Joint Autoscaling and Placement Across Evaluation Regimes in the Cloud-Edge Continuum</p>
             <p class="pub-authors"><b>L. Li</b>, A. Vaccarella, V. Lomonaco, M. Coppola</p>
-            <p class="pub-venue"><em>6th Workshop on Flexible Resource and Application Management on the Edge (FRAME), co-located with the 32nd International European Conference on Parallel and Distributed Computing (Euro-Par)</em>, Pisa, Italy.</p>
+            <p class="pub-venue"><em>6th Workshop on Flexible Resource and Application Management on the Edge (FRAME), co-located with the 32nd International European Conference on Parallel and Distributed Computing (Euro-Par)</em>, Pisa, Italy. Springer, LNCS 17119, to appear.</p>
             <p class="pub-links"><a href="https://arxiv.org/abs/2609.08946">arXiv</a> <a href="https://github.com/lilanpei/ContinuumBench">代码</a></p>
           </div>
         </li>
@@ -269,7 +271,7 @@
           <div>
             <p class="pub-title">Smart Adaptive Computing Across the Continuum: LLMs in IoT-Edge-Cloud Resource Management</p>
             <p class="pub-authors">A. Vaccarella, <b>L. Li</b>, V. Lomonaco, M. Coppola</p>
-            <p class="pub-venue"><em>6th Workshop on Flexible Resource and Application Management on the Edge (FRAME), co-located with Euro-Par</em>, Pisa, Italy.</p>
+            <p class="pub-venue"><em>6th Workshop on Flexible Resource and Application Management on the Edge (FRAME), co-located with Euro-Par</em>, Pisa, Italy. Springer, LNCS 17119, to appear.</p>
             <p class="pub-links"><a href="https://arxiv.org/abs/2609.09348">arXiv</a></p>
           </div>
         </li>
@@ -309,7 +311,7 @@
           <div>
             <p class="pub-title">The Future of Continual Learning in the Era of Foundation Models: Three Key Directions</p>
             <p class="pub-authors">J. Bell, L. Quarantiello, E. N. Coleman, <b>L. Li</b>, M. Li, M. Madeddu, E. Piccoli, V. Lomonaco</p>
-            <p class="pub-venue"><em>Workshops at the 4th International Conference on Hybrid Human-Artificial Intelligence (HHAI)</em>, CEUR-WS Vol-4074, pp.&nbsp;525–548.</p>
+            <p class="pub-venue"><em>Workshops at the 4th International Conference on Hybrid Human-Artificial Intelligence (HHAI)</em>, Pisa, Italy. CEUR-WS Vol-4074, pp.&nbsp;525–548.</p>
             <p class="pub-links"><a href="https://ceur-ws.org/Vol-4074/paper10-13.pdf">PDF</a> <a href="https://arxiv.org/abs/2506.03320">arXiv</a></p>
           </div>
         </li>
@@ -318,7 +320,7 @@
           <div>
             <p class="pub-title">A Compositional Paradigm for Foundation Models: Towards Smarter Robotic Agents</p>
             <p class="pub-authors">L. Quarantiello, E. Piccoli, J. Bell, M. Li, G. Carfì, E. N. Coleman, G. Gramaglia, <b>L. Li</b>, M. Madeddu, I. Testa, V. Lomonaco</p>
-            <p class="pub-venue"><em>7th Italian Conference on Robotics and Intelligent Machines (I-RIM)</em>, pp.&nbsp;255–257.</p>
+            <p class="pub-venue"><em>7th Italian Conference on Robotics and Intelligent Machines (I-RIM)</em>, Rome, Italy, pp.&nbsp;255–257.</p>
             <p class="pub-links"><a href="https://doi.org/10.5281/zenodo.17629900">DOI</a> <a href="https://arxiv.org/abs/2510.18608">arXiv</a></p>
           </div>
         </li>
@@ -362,7 +364,7 @@
             <li>设计评测方法，在异构的边缘、云和 Serverless 基础设施上对编排策略进行可复现的评估。</li>
             <li>探索基于大语言模型的连续体系统管理，以及用于调度、扩缩容与编排的基础模型控制器。</li>
           </ul>
-          <p class="tl-sub">ATLAS 实验室（原 COLLAGE 实验室）· 比萨大学 / LUISS 大学</p>
+          <p class="tl-sub">ATLAS 实验室（原 COLLAGE 实验室）· 比萨大学 / LUISS 大学 · 2025 年 11 月起</p>
           <ul>
             <li>研究在数据和任务不断变化的情况下，基础模型的持续学习与参数高效适应。</li>
             <li>研究基础模型在无需完全重新训练的情况下持续更新时的稳定性与遗忘问题。</li>
@@ -383,7 +385,7 @@
             <span class="when">2011.10 – 2015.01</span>
           </div>
           <ul>
-            <li>在 Intel / Android 平台上开发和维护相机 HAL 及驱动层；负责功能开发、图像质量调优和项目规划。</li>
+            <li>在 Intel / Android 平台上开发和维护相机硬件抽象层（HAL）及驱动；负责功能开发、图像质量调优和项目规划。</li>
           </ul>
         </li>
         <li>
@@ -418,7 +420,7 @@
           </div>
           <p class="tl-sub">毕业成绩 110/110</p>
           <ul>
-            <li>毕业论文：<em>Continual Policy Distillation of RL-based Controllers for Soft Robotic In-Hand Manipulation</em>，指导教师为 Vincenzo Lomonaco 与 Egidio Falotico（圣安娜高等研究院生物机器人研究所 BRAIR 实验室）。</li>
+            <li>毕业论文：<em>Continual Policy Distillation of RL-based Controllers for Soft Robotic In-Hand Manipulation</em>，指导教师为 Vincenzo Lomonaco（比萨大学）与 Egidio Falotico（圣安娜高等研究院生物机器人研究所 BRAIR 实验室）。</li>
           </ul>
         </li>
         <li>
@@ -437,9 +439,9 @@
         <div class="act">
           <h3>学术报告与海报</h3>
           <ul>
-            <li><b>报告</b> · “ContinuumBench: Benchmarking Joint Autoscaling and Placement Across Evaluation Regimes in the Cloud–Edge Continuum”，FRAME @ Euro-Par 2026，意大利比萨，2026 年 8 月。</li>
-            <li><b>报告</b> · “RL-based Dynamic Management of Structured Parallel Farm Skeletons on Serverless Platforms”，AHPC<sup>3</sup> @ Euromicro PDP 2026，罗马尼亚克卢日-纳波卡，2026 年 3 月。</li>
-            <li><b>报告</b> · “Adaptive AI-based Decentralized Resource Management in the Cloud–Edge Continuum”，AHPC<sup>3</sup> @ Euromicro PDP 2025，意大利都灵，2025 年 3 月。</li>
+            <li><b>报告</b> · “ContinuumBench: Benchmarking Joint Autoscaling and Placement Across Evaluation Regimes in the Cloud-Edge Continuum”，FRAME @&nbsp;Euro-Par 2026，意大利比萨，2026 年 8 月。</li>
+            <li><b>报告</b> · “RL-based Dynamic Management of Structured Parallel Farm Skeletons on Serverless Platforms”，AHPC<sup>3</sup> @&nbsp;Euromicro PDP 2026，罗马尼亚克卢日-纳波卡，2026 年 3 月。</li>
+            <li><b>报告</b> · “Adaptive AI-based Decentralized Resource Management in the Cloud-Edge Continuum”，AHPC<sup>3</sup> @&nbsp;Euromicro PDP 2025，意大利都灵，2025 年 3 月。</li>
             <li><b>海报</b> · “STABLE: A Continual Learning Optimizer with Adaptive Drift Control”，NeurIPS 2026，法国巴黎，2026 年 12 月。</li>
             <li><b>海报</b> · 比萨大学 PhD Spotlight 活动，2026 年 11 月。</li>
             <li><b>海报</b> · 比萨大学 PhD Spotlight 活动，2025 年 11 月。</li>
@@ -448,8 +450,8 @@
         <div class="act">
           <h3>学术服务</h3>
           <ul>
-            <li><b>审稿人</b> · ACM HPDC 2026、IEEE ICRA 2026、IEEE RoboSoft 2026、CoLLAs 2026、FRAME 2024 @ ACM HPDC。</li>
-            <li><b>学生志愿者</b> · ACM HPDC 2024，比萨。</li>
+            <li><b>审稿人</b> · ACM HPDC 2026、IEEE ICRA 2026、IEEE RoboSoft 2026、CoLLAs 2026、FRAME 2024 @&nbsp;ACM HPDC。</li>
+            <li><b>学生志愿者</b> · CoLLAs 2024、ACM HPDC 2024，比萨。</li>
           </ul>
           <h3>指导学生</h3>
           <ul>
@@ -460,8 +462,8 @@
           <h3>暑期学校与荣誉</h3>
           <ul>
             <li>ACM Europe HPC 暑期学校（Computer Architectures for AI &amp; Dedicated Applications），巴塞罗那超级计算中心，2024 年 9 月 · 获<b>杰出表现荣誉证书</b>。</li>
-            <li>利帕里复杂系统与社会系统计算暑期学校（Lipari School on Computational Complex &amp; Social Systems），2024 年。</li>
-            <li>第二届 CINI 全国高性能计算与新兴技术博士生学校，特伦托大学，2024 年。</li>
+            <li>利帕里复杂系统与社会系统计算暑期学校（Lipari School on Computational Complex &amp; Social Systems），2024 年 7 月。</li>
+            <li>第二届 CINI 高性能计算与新兴技术暑期学校，特伦托大学，2024 年 6 月。</li>
           </ul>
         </div>
         <div class="act">

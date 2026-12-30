@@ -13,7 +13,7 @@ This README is for whoever maintains the site next, and for anyone who wants to 
 - **Linked publications.** Every paper has a stable anchor (`#pub-iclr27`), so news items and research themes can link straight to it.
 - **Downloadable CV** as a PDF, linked from the menu and the contact links.
 - **Search and sharing metadata:** page description, Open Graph tags with a preview image for shared links, language alternates and, on the English page, a schema.org `Person` record.
-- **Light theme only, small and fast:** one stylesheet, about 30 lines of JavaScript and an SVG icon sprite.
+- **Light theme only, small and fast:** one stylesheet, about 60 lines of JavaScript and an SVG icon sprite.
 
 ## Repository layout
 
@@ -22,7 +22,7 @@ This README is for whoever maintains the site next, and for anyone who wants to 
 | `index.html` | The English page: bio, news, research, publications, experience, education and activities. |
 | `zh/index.html` | The Chinese page, with the same sections. It links to assets with `../` paths. |
 | `assets/css/style.css` | All styling, including the mobile layout. Colors and fonts are set at the top. |
-| `assets/js/main.js` | Highlights the current section in the menu, and keeps the section when switching language. |
+| `assets/js/main.js` | Highlights the current section in the menu, keeps the section when switching language, and keeps direct links (`#pub-…`) in place while the web fonts load. |
 | `assets/cv/Lanpei_Li_CV.pdf` | The downloadable CV, linked from both pages. |
 | `assets/icons.svg` | Icon sprite ([Font Awesome Free](https://fontawesome.com/), CC BY 4.0). |
 | `assets/profile.JPG`, `assets/favicon.svg` | Profile photo and browser-tab icon. |
@@ -92,7 +92,7 @@ The text, photo and CV are personal, so replace all of them with your own.
    - The header and hero: name, photo, contact links, and the CV link.
    - The sections and the footer.
 4. **Swap the files in `assets/`:** your photo, its square preview crop, CV PDF and favicon.
-5. **Restyle if you like.** Colors are CSS variables at the top of `style.css` (`--accent`, `--link`, `--bg`, …). Fonts come from Google Fonts, loaded in each page's `<head>`.
+5. **Restyle if you like.** Colors are CSS variables at the top of `style.css` (`--accent`, `--link`, `--bg`, …). Fonts come from Google Fonts, linked in each page's `<head>` so that they never hold up the page. Each address appears twice there (the second is for browsers without JavaScript), so change both.
 6. **One language only?** Delete the `zh/` folder, remove the `lang-switch` block from the header, and remove the `hreflang` links from the `<head>`. The script needs no change.
 7. **Icons.** The sprite provides `i-email`, `i-scholar`, `i-github`, `i-orcid`, `i-linkedin`, `i-cv`, `i-location` and `i-external`:
 

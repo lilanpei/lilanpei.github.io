@@ -23,7 +23,9 @@
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Source+Sans+3:ital,wght@0,400;0,600;0,700;1,400&family=Source+Serif+4:opsz,wght@8..60,600;8..60,700&display=swap">
+  <!-- Web fonts load without blocking the page, so it still shows if Google Fonts is slow or unreachable. -->
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Source+Sans+3:ital,wght@0,400;0,600;0,700;1,400&family=Source+Serif+4:opsz,wght@8..60,600;8..60,700&display=swap" media="print" onload="this.media='all'">
+  <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Source+Sans+3:ital,wght@0,400;0,600;0,700;1,400&family=Source+Serif+4:opsz,wght@8..60,600;8..60,700&display=swap"></noscript>
   <link rel="stylesheet" href="assets/css/style.css">
   <script type="application/ld+json">
   {
@@ -94,22 +96,22 @@
       <div class="hero-body">
       <div class="bio">
         <p>
-          I am a PhD candidate in Computer Science at the <a href="https://www.unipi.it/">University of Pisa</a> (39th cycle),
-          carrying out my research at the High Performance Computing Laboratory
-          (<a href="https://hpc.isti.cnr.it/">HPC-Lab</a>) of <a href="https://www.isti.cnr.it/">ISTI–CNR</a>. I am supervised by Massimo Coppola (ISTI–CNR)
-          and co-supervised by Vincenzo Lomonaco (LUISS University), and I also work with the
+          I am a PhD candidate in Computer Science at the <a href="https://www.unipi.it/">University of Pisa</a> (39th cycle). I carry out
+          my research at the High Performance Computing Laboratory (<a href="https://hpc.isti.cnr.it/">HPC-Lab</a>) of
+          <a href="https://www.isti.cnr.it/">ISTI–CNR</a>, the Institute of Information Science and Technologies of the
+          National Research Council of Italy. I am supervised by Massimo Coppola (ISTI–CNR) and co-supervised by Vincenzo Lomonaco (LUISS University), and I also work with the
           <a href="https://atlas.vincenzolomonaco.com/">ATLAS Lab</a> (University of Pisa / LUISS University).
         </p>
         <p>
           My research asks how <strong>AI-based controllers can manage structured applications across heterogeneous,
-          dynamic cloud–edge–IoT–space infrastructures</strong>. I design adaptive orchestration that combines
-          reinforcement learning, distributed systems and serverless / HPC platforms, and I build benchmarks that make
-          such controllers comparable. A complementary line of work on continual learning and parameter-efficient
+          dynamic cloud–edge–IoT–space infrastructures</strong>. I design adaptive orchestration methods that
+          combine reinforcement learning with distributed systems and serverless / HPC platforms, and I build benchmarks
+          that make such controllers comparable. A complementary line of work on continual learning and parameter-efficient
           fine-tuning (PEFT) lets foundation-model controllers keep adapting as requirements change.
         </p>
         <p>
-          Before my PhD I spent several years in industry as an embedded Android engineer at Lenovo and MobileXP,
-          working on camera HAL and device drivers.
+          Before my PhD, I spent several years in industry as an embedded Android engineer at Lenovo and MobileXP,
+          working on device drivers and the camera hardware abstraction layer (HAL).
         </p>
       </div>
 
@@ -128,16 +130,16 @@
           <h2 class="mini">Education</h2>
           <ul class="edu">
             <li>
-              <span class="edu-deg">Ph.D. in Computer Science</span>
+              <span class="edu-deg">PhD in Computer Science</span>
               <span class="edu-meta">University of Pisa · 2023 – present</span>
             </li>
             <li>
-              <span class="edu-deg">M.Sc. in Computing Science, 110/110</span>
+              <span class="edu-deg">MSc in Computing Science, 110/110</span>
               <span class="edu-meta">University of Pisa · 2023</span>
             </li>
             <li>
-              <span class="edu-deg">B.Eng. in Software Engineering</span>
-              <span class="edu-meta">Xi'an Institute of Posts &amp; Telecommunications · 2010</span>
+              <span class="edu-deg">BEng in Software Engineering</span>
+              <span class="edu-meta">Xi’an Institute of Posts &amp; Telecommunications · 2010</span>
             </li>
           </ul>
         </div>
@@ -151,18 +153,18 @@
       <ul class="news">
         <li><time datetime="2026-12">Dec 2026</time><span><a href="#pub-iclr27">“GroupRoute: Instruction-Guided Grouping and Routing for Continual Learning”</a> accepted at ICLR 2027.</span></li>
         <li><time datetime="2026-12">Dec 2026</time><span>Preprint and code for <a href="#pub-aaai27">EWC-IA3</a> (AAAI 2027) are now available on <a href="https://arxiv.org/abs/2612.04849">arXiv</a> and <a href="https://github.com/atlas-luiss/EWC-IA3">GitHub</a>.</span></li>
-        <li><time datetime="2026-11">Nov 2026</time><span>Poster at the 2026 PhD Spotlight event of the University of Pisa.</span></li>
+        <li><time datetime="2026-11">Nov 2026</time><span>Presented a poster at the 2026 PhD Spotlight Event of the University of Pisa.</span></li>
         <li><time datetime="2026-11">Nov 2026</time><span><a href="#pub-aaai27">“EWC-IA3: Adapter Geometry Determines Forgetting in Continual Parameter-Efficient Fine-Tuning”</a> accepted at AAAI 2027, Montréal, Canada.</span></li>
-        <li><time datetime="2026-11">Nov 2026</time><span><a href="#pub-risedl26">“Continual Instruction Tuning for LLM-based Management of Continuum Resources”</a> accepted at the RISE-DL workshop @ IoT 2026, Newcastle upon Tyne, UK.</span></li>
+        <li><time datetime="2026-11">Nov 2026</time><span><a href="#pub-risedl26">“Continual Instruction Tuning for LLM-based Management of Continuum Resources”</a> accepted at the RISE-DL workshop @&nbsp;IoT 2026, Newcastle upon Tyne, UK.</span></li>
         <li><time datetime="2026-11">Nov 2026</time><span>Preprint and code for <a href="#pub-neurips26">STABLE</a> (NeurIPS 2026) are now available on <a href="https://arxiv.org/abs/2611.10655">arXiv</a> and <a href="https://github.com/atlas-luiss/STABLE">GitHub</a>.</span></li>
         <li><time datetime="2026-09">Sep 2026</time><span><a href="#pub-neurips26">“STABLE: A Continual Learning Optimizer with Adaptive Drift Control”</a> accepted as a poster at NeurIPS 2026.</span></li>
-        <li><time datetime="2026-09">Sep 2026</time><span><a href="#pub-paa26">“On-Board Efficiency”</a>, comparing compressed deep models and classical models for Earth observation, published in <em>Pattern Analysis and Applications</em>.</span></li>
-        <li><time datetime="2026-08">Aug 2026</time><span>Presented <a href="#pub-frame26-bench">ContinuumBench</a> at the FRAME workshop @ Euro-Par 2026 in Pisa, alongside our companion paper on <a href="#pub-frame26-llm">LLMs for IoT–edge–cloud resource management</a>.</span></li>
-        <li><time datetime="2026-07">Jul 2026</time><span>Preprint of <a href="#pub-aixia26">“Winter Is Over for Continual Learning”</a> is online; it will appear in the AIxIA 2026 discussion paper track.</span></li>
-        <li><time datetime="2026-03">Mar 2026</time><span><a href="#pub-pdp26">RL-based management of farm skeletons on serverless platforms</a> presented at the AHPC<sup>3</sup> workshop @ Euromicro PDP 2026 in Cluj-Napoca, Romania.</span></li>
-        <li><time datetime="2025-11">Nov 2025</time><span>Poster at the 2025 PhD Spotlight event of the University of Pisa.</span></li>
-        <li><time datetime="2025-03">Mar 2025</time><span>Talk on <a href="#pub-pdp25">decentralized resource management in the cloud–edge continuum</a> at AHPC<sup>3</sup> @ Euromicro PDP 2025, Turin.</span></li>
-        <li><time datetime="2024-09">Sep 2024</time><span>Certificate of Honor for Outstanding Performance at the ACM Europe Summer School on HPC, Barcelona Supercomputing Center.</span></li>
+        <li><time datetime="2026-09">Sep 2026</time><span><a href="#pub-paa26">“On-Board Efficiency”</a>, a comparison of compressed deep learning and classical models for Earth observation, published in <em>Pattern Analysis and Applications</em>.</span></li>
+        <li><time datetime="2026-08">Aug 2026</time><span>Presented <a href="#pub-frame26-bench">ContinuumBench</a> at the FRAME workshop @&nbsp;Euro-Par 2026 in Pisa, alongside our companion paper on <a href="#pub-frame26-llm">LLMs for IoT–edge–cloud resource management</a>.</span></li>
+        <li><time datetime="2026-07">Jul 2026</time><span>Preprint of <a href="#pub-aixia26">“Winter Is Over for Continual Learning”</a> (AIxIA 2026) is now available on <a href="https://doi.org/10.20944/preprints202607.1116.v1">Preprints.org</a>.</span></li>
+        <li><time datetime="2026-03">Mar 2026</time><span>Gave a talk on <a href="#pub-pdp26">RL-based management of farm skeletons on serverless platforms</a> at the AHPC<sup>3</sup> workshop @&nbsp;Euromicro PDP 2026, Cluj-Napoca, Romania.</span></li>
+        <li><time datetime="2025-11">Nov 2025</time><span>Presented a poster at the 2025 PhD Spotlight Event of the University of Pisa.</span></li>
+        <li><time datetime="2025-03">Mar 2025</time><span>Gave a talk on <a href="#pub-pdp25">decentralized resource management in the cloud–edge continuum</a> at the AHPC<sup>3</sup> workshop @&nbsp;Euromicro PDP 2025, Turin, Italy.</span></li>
+        <li><time datetime="2024-09">Sep 2024</time><span>Received a Certificate of Honor for Outstanding Performance at the ACM Europe Summer School on HPC, Barcelona Supercomputing Center.</span></li>
       </ul>
     </section>
 
@@ -181,13 +183,14 @@
             <h3>Structured applications &amp; learning-based autoscaling</h3>
           </header>
           <p>
-            Structured applications are modelled as compositions of parallel skeletons with explicit bottleneck laws,
-            which gives controllers low-variance runtime features to learn from. I implemented a farm skeleton on
-            OpenFaaS over Kubernetes with a Gymnasium-based monitoring and control layer exposing queue, timing and QoS
-            metrics. On this testbed, an RL-based autoscaler of the worker pool compensates for serverless
-            orchestration delays and achieves near-perfect deadline satisfaction. It builds on an earlier hybrid model
-            in which local agents manage partitions of the continuum under partial observability, coordinated by a
-            global orchestrator.
+            I model structured applications as compositions of parallel skeletons: reusable patterns, such as the farm
+            (a pool of identical workers), with explicit bottleneck laws. This gives controllers low-variance runtime
+            features to learn from. I implemented a farm skeleton on OpenFaaS and Kubernetes, with a Gymnasium-based
+            monitoring and control layer that exposes queue, timing and quality-of-service (QoS) metrics. On this
+            testbed, the best reinforcement learning (RL) autoscaler compensates for serverless orchestration delays and
+            meets <strong>99%</strong> of task deadlines, against 51–66% for reactive baselines. This work builds on an
+            earlier hybrid architecture in which local agents each manage a part of the continuum from partial
+            observations, coordinated by a global orchestrator.
           </p>
           <p class="related">Papers: <a href="#pub-pdp25">PDP 2025</a> <a href="#pub-pdp26">PDP 2026</a></p>
         </article>
@@ -198,14 +201,14 @@
             <h3>ContinuumBench: an extended continuum platform &amp; benchmark</h3>
           </header>
           <p>
-            Grounded in an Earth observation workflow that fuses satellite imagery with IoT soil telemetry, I extended
-            the ECLYPSE simulator to a four-layer cloud–edge–IoT–space continuum with contact-scheduled satellite
-            visibility and store-and-forward buffering. ContinuumBench closes the control loop with dynamic workload
-            arrivals, worker elasticity and node failures, and introduces completion-aware accounting that scores late
-            and unfinished tasks as deadline misses. Across nine controllers, rankings depend on the evaluation regime:
-            completion-blind metrics mask deadline misses, while completion-aware accounting separates autoscalers with
-            matched throughput by up to <strong>50×</strong> in deadline misses. A learning-ready control layer on top
-            standardises observations, action schemas, feasibility masks and traces, turning benchmark runs into
+            Starting from an Earth observation workflow that fuses satellite imagery with IoT soil telemetry, I extended
+            the ECLYPSE simulator to a four-layer cloud–edge–IoT–space continuum, with scheduled satellite contacts and
+            store-and-forward buffering. On this basis, ContinuumBench evaluates controllers in a closed loop under dynamic
+            workload arrivals, worker elasticity and node failures. Its completion-aware accounting counts late and
+            unfinished tasks as deadline misses. Tests with nine controllers show why this matters: in one scenario, two
+            autoscalers both complete every task, yet one misses <strong>1%</strong> of deadlines and the other
+            <strong>57%</strong>, a gap that completion-only metrics hide. On top, a learning-ready control layer
+            standardizes observations, action schemas, feasibility masks and traces, turning benchmark runs into
             reproducible datasets.
           </p>
           <p class="related">Papers: <a href="#pub-frame26-bench">FRAME 2026</a> <a href="#pub-paa26">PAA 2026</a></p>
@@ -217,13 +220,13 @@
             <h3>Continual adaptation &amp; foundation-model control</h3>
           </header>
           <p>
-            With the ATLAS Lab I work on continual learning and efficient adaptation of foundation models: calibration
-            of continual learners, the STABLE optimiser with adaptive drift control, and continual
+            With the ATLAS Lab, I work on continual learning and the efficient adaptation of foundation models:
+            calibration of continual learners, the STABLE optimizer with adaptive drift control, and continual
             parameter-efficient fine-tuning. Bringing these methods back to the continuum, I study foundation-model
-            controllers adapted across sequential management regimes, with candidate actions constrained by a
-            simulator-validated safety boundary, and measure when continual adaptation forgets the rare but decisive
-            scaling decisions of earlier regimes. Earlier, with the BioRobotics Institute of Scuola Superiore
-            Sant'Anna, I developed continual policy distillation for RL controllers in soft robotic in-hand
+            controllers that adapt across a sequence of management regimes, with their candidate actions kept within a
+            simulator-validated safety boundary. I also measure when this adaptation forgets the rare but decisive
+            scaling decisions of previous regimes. Earlier, with the BioRobotics Institute of Scuola Superiore
+            Sant’Anna, I developed continual policy distillation for RL controllers in soft robotic in-hand
             manipulation.
           </p>
           <p class="related">Papers: <a href="#pub-iclr27">ICLR 2027</a> <a href="#pub-aaai27">AAAI 2027</a> <a href="#pub-neurips26">NeurIPS 2026</a> <a href="#pub-risedl26">RISE-DL 2026</a> <a href="#pub-frame26-llm">FRAME 2026</a> <a href="#pub-aixia26">AIxIA 2026</a> <a href="#pub-hhai25">HHAI 2025</a> <a href="#pub-irim25">I-RIM 2025</a> <a href="#pub-cvprw24">CVPRW 2024</a> <a href="#pub-robosoft24">RoboSoft 2024</a></p>
@@ -231,31 +234,32 @@
       </div>
 
       <div class="next">
-        <h3 class="next-title">Next: learning objectives from operator intent</h3>
+        <h3 class="next-title">Next: learning control objectives from operator intent</h3>
         <p>
-          Today's controllers optimise objectives whose weights are fixed in advance, while operators state
-          prioritised and sometimes conflicting requirements as service-level agreements. My next steps move from
-          selecting actions under a fixed objective to <strong>learning the objective from operator intent</strong>,
-          and keeping that translation current as requirements evolve.
+          Today’s controllers optimize objectives whose weights are fixed in advance, while operators state
+          prioritized and sometimes conflicting requirements as service-level agreements (SLAs). My next step is to move
+          from selecting actions under a fixed objective to <strong>learning the objective from operator
+          intent</strong>, and to keep it up to date as requirements evolve. First results are in our
+          <a href="#pub-risedl26">RISE-DL 2026</a> paper.
         </p>
         <div class="next-grid">
           <div class="next-item">
             <h4>Continual intent translation</h4>
-            <p>A strategic language model maps sequences of intents and telemetry to control parameters, while a
+            <p>A strategic language model maps incoming intents and telemetry to control parameters, while a
             deterministic tactical controller enforces feasibility within sub-second epochs. Continual instruction
-            tuning with parameter-efficient adapters preserves earlier translations as new intents arrive.</p>
+            tuning with parameter-efficient adapters aims to preserve earlier translations as new intents arrive.</p>
           </div>
           <div class="next-item">
             <h4>Execution-grounded benchmark</h4>
-            <p>Sequential SLA-to-control tasks scored by their closed-loop optimality gap in simulation rather than by
-            parameter equality, reporting forgetting, forward transfer and behaviour on infeasible requests. Intent
-            streams and reference traces will be released with ContinuumBench.</p>
+            <p>A suite of sequential SLA-to-control tasks, scored by the closed-loop optimality gap in simulation rather
+            than by an exact match of parameters. It will report forgetting, forward transfer and behavior on infeasible
+            requests. Intent streams and reference traces will be released with ContinuumBench.</p>
           </div>
           <div class="next-item">
             <h4>Feedback-driven multi-agent orchestration</h4>
-            <p>Testing when feedback-triggered orchestration beats open-loop control across continuum tiers, under
-            varying workload, connectivity and cross-tier objective conflicts, with ablations of the cross-tier
-            mediator and trust gate.</p>
+            <p>Experiments on when feedback-triggered orchestration beats open-loop control across continuum tiers, as
+            workload, connectivity and conflicts between tier objectives vary. Ablation studies will show how much the
+            cross-tier mediator and the trust gate each contribute.</p>
           </div>
         </div>
       </div>
@@ -303,7 +307,7 @@
             <p class="pub-title">Continual Instruction Tuning for LLM-based Management of Continuum Resources</p>
             <p class="pub-authors"><b>L. Li</b>, A. Vaccarella, V. Lomonaco, M. Coppola</p>
             <p class="pub-venue"><em>Workshop on Research and Innovation in Scalable and Efficient Deep Learning (RISE-DL), co-located with the 16th International Conference on the Internet of Things (IoT)</em>, Newcastle upon Tyne, UK. ACM, to appear.</p>
-            <p class="pub-links"><a href="https://arxiv.org/abs/2611.10292">arXiv</a></p>
+            <p class="pub-links"><a href="https://arxiv.org/abs/2611.10292">arXiv</a> <a href="https://github.com/lilanpei/continuum-intent-compiler">Code</a></p>
           </div>
         </li>
         <li class="pub" id="pub-aixia26">
@@ -311,8 +315,8 @@
           <div>
             <p class="pub-title">Winter Is Over for Continual Learning: From Continual Representation Learning to Continual Learning Agents</p>
             <p class="pub-authors">L. Quarantiello, <b>L. Li</b>, E. Tavan, I. Testa, G. Carfì, G. Gramaglia, J. Bell, D. Malitesta, P. Averty, E. N. Coleman, V. Lomonaco</p>
-            <p class="pub-venue"><em>24th International Conference of the Italian Association for Artificial Intelligence (AIxIA), discussion paper track</em>, Perugia, Italy. CEUR-WS, to appear.</p>
-            <p class="pub-links"><a href="https://doi.org/10.20944/preprints202607.1116.v1">Preprint</a></p>
+            <p class="pub-venue"><em>24th International Conference of the Italian Association for Artificial Intelligence (AIxIA), discussion paper track</em>, Perugia, Italy. CEUR-WS Vol-4270.</p>
+            <p class="pub-links"><a href="https://ceur-ws.org/Vol-4270/short9.pdf">PDF</a> <a href="https://doi.org/10.20944/preprints202607.1116.v1">Preprint</a></p>
           </div>
         </li>
         <li class="pub" id="pub-frame26-bench">
@@ -320,7 +324,7 @@
           <div>
             <p class="pub-title">ContinuumBench: Benchmarking Joint Autoscaling and Placement Across Evaluation Regimes in the Cloud-Edge Continuum</p>
             <p class="pub-authors"><b>L. Li</b>, A. Vaccarella, V. Lomonaco, M. Coppola</p>
-            <p class="pub-venue"><em>6th Workshop on Flexible Resource and Application Management on the Edge (FRAME), co-located with the 32nd International European Conference on Parallel and Distributed Computing (Euro-Par)</em>, Pisa, Italy.</p>
+            <p class="pub-venue"><em>6th Workshop on Flexible Resource and Application Management on the Edge (FRAME), co-located with the 32nd International European Conference on Parallel and Distributed Computing (Euro-Par)</em>, Pisa, Italy. Springer, LNCS 17119, to appear.</p>
             <p class="pub-links"><a href="https://arxiv.org/abs/2609.08946">arXiv</a> <a href="https://github.com/lilanpei/ContinuumBench">Code</a></p>
           </div>
         </li>
@@ -329,7 +333,7 @@
           <div>
             <p class="pub-title">Smart Adaptive Computing Across the Continuum: LLMs in IoT-Edge-Cloud Resource Management</p>
             <p class="pub-authors">A. Vaccarella, <b>L. Li</b>, V. Lomonaco, M. Coppola</p>
-            <p class="pub-venue"><em>6th Workshop on Flexible Resource and Application Management on the Edge (FRAME), co-located with Euro-Par</em>, Pisa, Italy.</p>
+            <p class="pub-venue"><em>6th Workshop on Flexible Resource and Application Management on the Edge (FRAME), co-located with Euro-Par</em>, Pisa, Italy. Springer, LNCS 17119, to appear.</p>
             <p class="pub-links"><a href="https://arxiv.org/abs/2609.09348">arXiv</a></p>
           </div>
         </li>
@@ -369,7 +373,7 @@
           <div>
             <p class="pub-title">The Future of Continual Learning in the Era of Foundation Models: Three Key Directions</p>
             <p class="pub-authors">J. Bell, L. Quarantiello, E. N. Coleman, <b>L. Li</b>, M. Li, M. Madeddu, E. Piccoli, V. Lomonaco</p>
-            <p class="pub-venue"><em>Workshops at the 4th International Conference on Hybrid Human-Artificial Intelligence (HHAI)</em>, CEUR-WS Vol-4074, pp.&nbsp;525–548.</p>
+            <p class="pub-venue"><em>Workshops at the 4th International Conference on Hybrid Human-Artificial Intelligence (HHAI)</em>, Pisa, Italy. CEUR-WS Vol-4074, pp.&nbsp;525–548.</p>
             <p class="pub-links"><a href="https://ceur-ws.org/Vol-4074/paper10-13.pdf">PDF</a> <a href="https://arxiv.org/abs/2506.03320">arXiv</a></p>
           </div>
         </li>
@@ -378,7 +382,7 @@
           <div>
             <p class="pub-title">A Compositional Paradigm for Foundation Models: Towards Smarter Robotic Agents</p>
             <p class="pub-authors">L. Quarantiello, E. Piccoli, J. Bell, M. Li, G. Carfì, E. N. Coleman, G. Gramaglia, <b>L. Li</b>, M. Madeddu, I. Testa, V. Lomonaco</p>
-            <p class="pub-venue"><em>7th Italian Conference on Robotics and Intelligent Machines (I-RIM)</em>, pp.&nbsp;255–257.</p>
+            <p class="pub-venue"><em>7th Italian Conference on Robotics and Intelligent Machines (I-RIM)</em>, Rome, Italy, pp.&nbsp;255–257.</p>
             <p class="pub-links"><a href="https://doi.org/10.5281/zenodo.17629900">DOI</a> <a href="https://arxiv.org/abs/2510.18608">arXiv</a></p>
           </div>
         </li>
@@ -418,14 +422,14 @@
           </div>
           <p class="tl-sub">HPC-Lab, ISTI–CNR · research associate since May 2024</p>
           <ul>
-            <li>Resource management across the cloud–edge continuum, serverless orchestration and structured parallel skeletons.</li>
-            <li>Benchmarking methodology for reproducible evaluation of orchestration policies across heterogeneous edge, cloud and serverless infrastructures.</li>
-            <li>LLM-assisted management of continuum systems and foundation-model-based controllers for scheduling, scaling and orchestration.</li>
+            <li>Studying resource management across the cloud–edge continuum, serverless orchestration and structured parallel skeletons.</li>
+            <li>Designed a benchmarking methodology for the reproducible evaluation of orchestration policies across heterogeneous edge, cloud and serverless infrastructures.</li>
+            <li>Investigating LLM-assisted management of continuum systems, and developing foundation-model-based controllers for scheduling, scaling and orchestration.</li>
           </ul>
-          <p class="tl-sub">ATLAS Lab (formerly COLLAGE Lab) · University of Pisa / LUISS University</p>
+          <p class="tl-sub">ATLAS Lab (formerly COLLAGE Lab) · University of Pisa / LUISS University · since Nov 2025</p>
           <ul>
-            <li>Continual learning and parameter-efficient adaptation of foundation models under sequential data and task shifts.</li>
-            <li>Stability and forgetting when foundation models are updated over time without full retraining.</li>
+            <li>Conducting research on continual learning and the parameter-efficient adaptation of foundation models under sequential data and task shifts.</li>
+            <li>Studying stability and forgetting when foundation models are updated over time without full retraining.</li>
           </ul>
         </li>
         <li>
@@ -443,7 +447,7 @@
             <span class="when">Oct 2011 – Jan 2015</span>
           </div>
           <ul>
-            <li>Developed and maintained camera HAL and driver layers on Intel / Android; led feature development, image-quality tuning and project planning.</li>
+            <li>Developed and maintained the camera hardware abstraction layer (HAL) and drivers for Android devices on Intel platforms; led feature development, image-quality tuning and project planning.</li>
           </ul>
         </li>
         <li>
@@ -452,7 +456,7 @@
             <span class="when">Aug 2010 – Aug 2011</span>
           </div>
           <ul>
-            <li>Device drivers (keypad, camera, battery / charger) for Qualcomm / Android mobile devices; bring-up of new hardware build environments.</li>
+            <li>Developed device drivers (keypad, camera, battery and charger) for Qualcomm-based Android devices, and set up build environments for new hardware.</li>
           </ul>
         </li>
       </ol>
@@ -461,29 +465,29 @@
       <ol class="timeline">
         <li>
           <div class="tl-head">
-            <h3>Ph.D. in Computer Science <span class="at">University of Pisa</span></h3>
+            <h3>PhD in Computer Science <span class="at">University of Pisa</span></h3>
             <span class="when">Nov 2023 – present</span>
           </div>
           <p class="tl-sub">39th cycle · research at HPC-Lab, ISTI–CNR</p>
           <ul>
             <li>Thesis: submitted Oct 2026; awaiting external evaluation and defense.</li>
-            <li>Curriculum: <em>Distributed Management and Dependability of Structured Applications over the Cloud/IoT Continuum</em>.</li>
+            <li>Curriculum (research track): <em>Distributed Management and Dependability of Structured Applications over the Cloud/IoT Continuum</em>.</li>
             <li>Supervisor: Massimo Coppola (ISTI–CNR) · co-supervisor: Vincenzo Lomonaco (LUISS University).</li>
           </ul>
         </li>
         <li>
           <div class="tl-head">
-            <h3>M.Sc. in Computing Science <span class="at">University of Pisa</span></h3>
+            <h3>MSc in Computing Science <span class="at">University of Pisa</span></h3>
             <span class="when">Sep 2015 – Jul 2023</span>
           </div>
           <p class="tl-sub">Final mark 110/110</p>
           <ul>
-            <li>Thesis: <em>Continual Policy Distillation of RL-based Controllers for Soft Robotic In-Hand Manipulation</em>, advised by Vincenzo Lomonaco and Egidio Falotico (BRAIR Lab, The BioRobotics Institute, Scuola Superiore Sant'Anna).</li>
+            <li>Thesis: <em>Continual Policy Distillation of RL-based Controllers for Soft Robotic In-Hand Manipulation</em>, advised by Vincenzo Lomonaco (University of Pisa) and Egidio Falotico (BRAIR Lab, The BioRobotics Institute, Scuola Superiore Sant’Anna).</li>
           </ul>
         </li>
         <li>
           <div class="tl-head">
-            <h3>B.Eng. in Software Engineering <span class="at">Xi'an Institute of Posts &amp; Telecommunications</span></h3>
+            <h3>BEng in Software Engineering <span class="at">Xi’an Institute of Posts &amp; Telecommunications</span></h3>
             <span class="when">Sep 2006 – Jul 2010</span>
           </div>
         </li>
@@ -497,9 +501,9 @@
         <div class="act">
           <h3>Talks &amp; posters</h3>
           <ul>
-            <li><b>Talk</b> · ContinuumBench: Benchmarking Joint Autoscaling and Placement Across Evaluation Regimes in the Cloud–Edge Continuum. FRAME @ Euro-Par 2026, Pisa, Aug 2026.</li>
-            <li><b>Talk</b> · RL-based Dynamic Management of Structured Parallel Farm Skeletons on Serverless Platforms. AHPC<sup>3</sup> @ Euromicro PDP 2026, Cluj-Napoca, Mar 2026.</li>
-            <li><b>Talk</b> · Adaptive AI-based Decentralized Resource Management in the Cloud–Edge Continuum. AHPC<sup>3</sup> @ Euromicro PDP 2025, Turin, Mar 2025.</li>
+            <li><b>Talk</b> · ContinuumBench: Benchmarking Joint Autoscaling and Placement Across Evaluation Regimes in the Cloud-Edge Continuum. FRAME @&nbsp;Euro-Par 2026, Pisa, Italy, Aug 2026.</li>
+            <li><b>Talk</b> · RL-based Dynamic Management of Structured Parallel Farm Skeletons on Serverless Platforms. AHPC<sup>3</sup> @&nbsp;Euromicro PDP 2026, Cluj-Napoca, Romania, Mar 2026.</li>
+            <li><b>Talk</b> · Adaptive AI-based Decentralized Resource Management in the Cloud-Edge Continuum. AHPC<sup>3</sup> @&nbsp;Euromicro PDP 2025, Turin, Italy, Mar 2025.</li>
             <li><b>Poster</b> · STABLE: A Continual Learning Optimizer with Adaptive Drift Control. NeurIPS 2026, Paris, Dec 2026.</li>
             <li><b>Poster</b> · PhD Spotlight Event, University of Pisa, Nov 2026.</li>
             <li><b>Poster</b> · PhD Spotlight Event, University of Pisa, Nov 2025.</li>
@@ -508,20 +512,20 @@
         <div class="act">
           <h3>Academic service</h3>
           <ul>
-            <li><b>Reviewer</b> · ACM HPDC 2026, IEEE ICRA 2026, IEEE RoboSoft 2026, CoLLAs 2026, FRAME 2024 @ ACM HPDC.</li>
-            <li><b>Student volunteer</b> · ACM HPDC 2024, Pisa.</li>
+            <li><b>Reviewer</b> · ACM HPDC 2026, IEEE ICRA 2026, IEEE RoboSoft 2026, CoLLAs 2026, FRAME 2024 @&nbsp;ACM HPDC.</li>
+            <li><b>Student volunteer</b> · CoLLAs 2024 and ACM HPDC 2024, Pisa.</li>
           </ul>
           <h3>Mentoring</h3>
           <ul>
-            <li><b>B.Sc. thesis co-supervision</b> · <em>Machine Learning Model Compression for On-Board Earth Observation</em>, University of Pisa, 2024. Extended into a co-authored <a href="#pub-paa26">journal article</a>.</li>
+            <li><b>BSc thesis co-supervision</b> · <em>Machine Learning Model Compression for On-Board Earth Observation</em>, University of Pisa, 2024. Later extended into a co-authored <a href="#pub-paa26">journal article</a>.</li>
           </ul>
         </div>
         <div class="act">
           <h3>Schools &amp; awards</h3>
           <ul>
             <li>ACM Europe Summer School on HPC: Computer Architectures for AI &amp; Dedicated Applications, Barcelona Supercomputing Center, Sep 2024 · <b>Certificate of Honor for Outstanding Performance</b>.</li>
-            <li>Lipari School on Computational Complex &amp; Social Systems, 2024.</li>
-            <li>2nd CINI National PhD School on HPC &amp; Emerging Technologies, University of Trento, 2024.</li>
+            <li>Lipari School on Computational Complex &amp; Social Systems, Jul 2024.</li>
+            <li>2nd CINI Summer School on HPC &amp; Emerging Technologies, University of Trento, Jun 2024.</li>
           </ul>
         </div>
         <div class="act">
